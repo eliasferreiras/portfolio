@@ -211,3 +211,54 @@ article h2 {
   color: var(--destaque-inverso);
   font-size: 1.1em;
 }
+
+/* Projetos */
+
+.projeto-container {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 20px;
+}
+
+.projeto-container .projeto {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: var(--fundo-principal);
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 5px solid var(--destaque-inverso);
+  transition: border 0.3s;
+  cursor: pointer;
+}
+
+.projeto-container .projeto:hover {
+  border-left: 15px solid var(--destaque);
+}
+
+.projeto-container .foto {
+  width: 1005;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+  background-color: var(--destaque);
+  color: var(--texto-inverso);
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: var(--texto-inverso);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: var(--destaque-inverso);
+}
